@@ -6,7 +6,7 @@ public class StringEx {
     public static void main(String[] as){
         Scanner sc=new Scanner(System.in);
 
-        String name="aman";
+        String name="aman,abhishek,subham,bipin,adeyy";
         String name1="AMAN";
         String name2=new String(" aman");
         System.out.println(name==name2);
@@ -20,7 +20,10 @@ public class StringEx {
         System.out.println(name.trim());
         System.out.println(name1.substring(0,3));
         System.out.println(name1.replace('M','m'));
-        System.out.println("java,c++".split(","));
+        String[] arr=name.split(",");
+        for(String num:arr){
+        System.out.println(num);
+        }
         System.out.println(name.contains("an"));
         System.out.println(name.startsWith("a"));
         System.out.println(name.endsWith("n"));

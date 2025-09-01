@@ -1,6 +1,7 @@
 package Interface;
 
-public interface Printer {
+public interface
+Printer {
     void print();
 
 }

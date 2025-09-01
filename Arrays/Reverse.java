@@ -3,7 +3,6 @@ package Arrays;
 import java.util.Scanner;
 
 public class Reverse {
-
    public static void revers(int[] arr,int arrSize){
         int sp=0,ep=arrSize-1;
         while(sp<=ep){

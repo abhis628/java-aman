@@ -10,12 +10,12 @@ class Empolyee extends Person{
         System.out.println("empolyee name is ag");
     }
 }
-class Manager extends Empolyee {
+class Manager1 extends Empolyee {
     void showinfo(){
         System.out.println("manager name is ae");
     }
   public static void main(String[] as){
-        Manager s1=new Manager();
+        Manager1 s1=new Manager1();
         s1.show();
         s1.details();
         s1.showinfo();
